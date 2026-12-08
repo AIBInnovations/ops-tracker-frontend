@@ -1,7 +1,6 @@
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-
 /** @type {import('tailwindcss').Config} */
 
 /** Semantic colour built from the RGB channels held in a CSS variable. */
